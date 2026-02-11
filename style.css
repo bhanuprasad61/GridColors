@@ -1,0 +1,76 @@
+.box{
+    width: 700px;
+    height: 300px;
+    border: 10px solid black;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto auto auto;
+}
+
+.itembox1{
+    background-color: green;
+    grid-row: 1 / 4;
+}
+
+.itembox2{
+    background-color: green;
+    grid-column: 2 / 4;
+}
+
+.itembox3{
+    background-color: brown;
+}
+
+.itembox4{
+    background-color:blue;
+    g
+}
+
+.itembox5{
+    background-color: violet;
+}
+
+.itembox6{
+    background-color: violet;
+   
+
+}
+
+.itembox7{
+    background-color:blue;
+    
+}
+
+.itembox8{
+    background-color: green;
+    grid-column: 4;
+    grid-row-start: 2 ;
+     grid-row-end: 4 ;
+}
+
+.itembox9{
+    background-color: pink
+}
+
+.itembox10{
+    background-color:pink;
+     
+}
+
+.itembox11{
+    background-color:orange;
+    columns:3;
+    
+     
+}
+
+.itembox12{
+    background-color: green;
+     
+}
+h1{
+  color:rebeccapurple;
+  font-size:3rem;
+    text-align: center;
+}
